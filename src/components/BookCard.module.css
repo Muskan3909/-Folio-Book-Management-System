@@ -1,0 +1,137 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(27, 58, 45, 0.1);
+}
+
+.spine {
+  height: 5px;
+  flex-shrink: 0;
+}
+
+.body {
+  padding: 16px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.genre {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 1.35;
+  margin-bottom: 4px;
+}
+
+.author {
+  font-size: 12px;
+  color: var(--muted);
+  font-style: italic;
+  margin-bottom: 10px;
+}
+
+.stars {
+  display: flex;
+  gap: 1px;
+  margin-bottom: 8px;
+}
+
+.starFilled {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.starEmpty {
+  color: var(--border);
+  font-size: 12px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.tag {
+  display: inline-block;
+  background: var(--tag-bg);
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+.tagMuted {
+  background: #f0ece6;
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.desc {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.55;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.actions {
+  display: flex;
+  border-top: 1px solid var(--border);
+}
+
+.actionBtn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.15s;
+}
+
+.editBtn {
+  color: var(--primary);
+  border-right: 1px solid var(--border);
+}
+
+.editBtn:hover {
+  background: var(--tag-bg);
+}
+
+.deleteBtn {
+  color: var(--danger);
+}
+
+.deleteBtn:hover {
+  background: #fdf0f0;
+}

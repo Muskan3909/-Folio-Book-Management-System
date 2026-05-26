@@ -1,0 +1,64 @@
+/* ── Google Fonts (already loaded in index.html) ────────────────── */
+
+/* ── Design tokens ──────────────────────────────────────────────── */
+:root {
+  --bg:      #F7F3EC;
+  --surface: #FFFFFF;
+  --primary: #1B3A2D;
+  --accent:  #C4933F;
+  --text:    #1A1410;
+  --muted:   #6B5F54;
+  --border:  #E2D9CC;
+  --danger:  #A32D2D;
+  --tag-bg:  #E8F0EB;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Source Serif 4', Georgia, serif;
+}
+
+/* ── Reset ──────────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+button {
+  font-family: inherit;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+/* ── Scrollbar (webkit) ─────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
